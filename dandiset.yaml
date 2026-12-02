@@ -20,10 +20,10 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: one-photon microscopy technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 490919707331
-  numberOfFiles: 7
+  numberOfBytes: 617566016146
+  numberOfFiles: 9
   numberOfSamples: 1
-  numberOfSubjects: 6
+  numberOfSubjects: 8
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
